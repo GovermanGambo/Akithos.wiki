@@ -11,7 +11,7 @@ public class MyApp : Application
 ...
 ```
 
-This will require you to implement two methods: `Configure(ApplicationOptions options)` and `DrawGUI()`. The former lets you configure your application.
+This will require you to implement two methods: `Configure(ApplicationOptions options)` and `OnDrawGUI()`. The former lets you configure your application.
 
 For example, let's set our window properties:
 ```csharp
