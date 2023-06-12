@@ -1,5 +1,7 @@
 Consumer applications of Akithos should be a console application.
 
+# Creating an application
+
 Akithos requires you to extend the `Application` class:
 ```csharp
 // MyApp.cs
@@ -47,5 +49,20 @@ Now, we can go into the `OnDrawGUI` method that we've implemented in `MyApp.cs` 
 protected override void OnDrawGUI()
 {
     ImGui.ShowDemoWindow();
+}
+```
+
+# Persisting ImGui state
+Akithos lets you easily configure the file which ImGui should store its settings, using the `Configure` method:
+```csharp
+// MyApp.cs
+
+protected override void Configure(ApplicationOptions options)
+{
+    options
+        .ConfigureImGui(imGuiOptions =>
+        {
+            imGuiOptions.UseIniSettingsFile("imgui.ini");
+        });
 }
 ```
