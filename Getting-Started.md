@@ -36,7 +36,7 @@ Next, we'll go into the `Program.cs` class and write the following:
 
 using Akithos;
 
-AppBuilder.Configure<Application>().Start();
+AppBuilder.Configure<MyApp>().Start();
 ```
 
 This will tell Akithos to use our custom `Application` class as an entrypoint and start the application.
